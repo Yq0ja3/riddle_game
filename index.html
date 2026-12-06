@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>傳遞意志的神廟</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="mobile-container">
+        <!-- 1. 最上排：主題與題目 -->
+        <header class="quiz-header">
+            <span class="badge" id="quizTheme">主題載入中...</span>
+            <h1 class="quiz-question" id="quizQuestion">題目載入中...</h1>
+        </header>
+
+        <!-- 2. 頁面中央：輸入答案區 -->
+        <main class="answer-section">
+            <input type="text" id="answerInput" placeholder="請在此輸入你的答案..." autocomplete="off">
+            <button class="btn-submit" onclick="checkAnswer()">送出答案</button>
+            <div class="error-msg" id="errorMsg">❌ 回答錯誤，請再想想看！</div>
+        </main>
+
+        <!-- 3. 下方：7 個解題線索並排區 -->
+        <section class="clues-section">
+            <div class="clues-title">🔍 解題線索（點擊線索可放大檢視）</div>
+            <div class="clues-grid" id="cluesGrid">
+                <!-- 由 quiz.js 自動生成 7 個線索 -->
+            </div>
+        </section>
+    </div>
+
+    <!-- 點擊線索後的放大燈箱（方便手機看清楚圖片或長文字） -->
+    <div class="modal-overlay" id="clueModal" onclick="closeModal()">
+        <div class="modal-box" onclick="event.stopPropagation()">
+            <div class="modal-header" id="modalTitle">線索 #1</div>
+            <div class="modal-body" id="modalContent"></div>
+            <button class="btn-close" onclick="closeModal()">關閉線索</button>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
