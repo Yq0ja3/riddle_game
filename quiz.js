@@ -19,7 +19,7 @@ const quizConfig = {
     // type 可以填 "text" (純文字)、"image" (圖片)、或 "empty" (尚未公開的空白線索)
     clues: [
         { type: "text", content: "612 , 250 , 311" },
-        { type: "empty", content: "賓州，台灣，日本" }, // 請將圖片放入 images 資料夾
+        { type: "text", content: "賓州，台灣，日本" }, // 請將圖片放入 images 資料夾
         { type: "empty", content: "印第安納波利斯" },
         { type: "empty", content: "塞爾維亞，德國科隆，奧地利薩爾斯堡" },
         { type: "empty", content: "費城，台北，東京" },
