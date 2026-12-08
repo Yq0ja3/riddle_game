@@ -20,7 +20,7 @@ const quizConfig = {
     clues: [
         { type: "text", content: "612 , 250 , 311" },
         { type: "text", content: "賓州，台灣，日本" }, // 請將圖片放入 images 資料夾
-        { type: "empty", content: "印第安納波利斯" },
+        { type: "text", content: "印第安納波利斯" },
         { type: "empty", content: "塞爾維亞，德國科隆，奧地利薩爾斯堡" },
         { type: "empty", content: "費城，台北，東京" },
         { type: "empty", content: "JFK Plaza，台北101，i-LAND Tower" },
