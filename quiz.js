@@ -23,7 +23,7 @@ const quizConfig = {
         { type: "text", content: "印第安納波利斯" },
         { type: "text", content: "塞爾維亞，德國科隆，奧地利薩爾斯堡" },
         { type: "text", content: "費城，台北，東京" },
-        { type: "empty", content: "JFK Plaza，台北101，i-LAND Tower" },
+        { type: "text", content: "JFK Plaza，台北101，i-LAND Tower" },
         { type: "empty", content: "四個字" }
     ]
 };
